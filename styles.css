@@ -591,7 +591,17 @@
       max-width: 62ch;
       line-height: 1.55;
     }
-  
+
+    .footer-bottom__legal a {
+      color: var(--brand-clay-light);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .footer-bottom__legal a:hover {
+      color: #fff;
+    }
+
     .footer-bottom__social {
       display: flex;
       align-items: center;
